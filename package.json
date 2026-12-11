@@ -1,0 +1,1 @@
+{"description":"The Lantern Whale of the Cloud Sea — a deterministic procedural painting for make.fun's The Grand Fantastic Image bounty.","name":"grand-fantastic-lantern-whale","private":true,"scripts":{"start":"node main.ts"},"type":"module"}
